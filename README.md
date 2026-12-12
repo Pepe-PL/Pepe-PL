@@ -11,13 +11,19 @@
 | [KWordle.koplugin](https://github.com/Pepe-PL/KWordle.koplugin) | Wordle game for KOReader – a port of KWordle by crizmo (kurizu). | Lua |
 | [X-Ray_Story-So-Far-Patch](https://github.com/Pepe-PL/X-Ray_Story-So-Far-Patch) | KOReader user patch adding a spoiler-free "Story So Far" AI recap to the X-Ray plugin, without modifying the plugin's files. | Lua |
 
-### 🍴 Forks & contributions
+### 🍴 Forks
 
 | Project | Description |
 |---|---|
-| [xray.koplugin_with_story-so-far](https://github.com/Pepe-PL/xray.koplugin_with_story-so-far) | X-Ray plugin for KOReader (character tracking, timeline, historical context) with my "Story So Far" feature. |
 | [appstore.koplugin](https://github.com/Pepe-PL/appstore.koplugin) | Discover, install and update community KOReader plugins and patches right on your device. |
 | [KWordle](https://github.com/Pepe-PL/KWordle) | Wordle for jailbroken Kindle devices. |
 | [Pepe_PL_dino](https://github.com/Pepe-PL/Pepe_PL_dino) | 🦕 My Orpheus (Hack Club mascot) drawing for [rawr.hackclub.com](https://hack.af/draw-dino). |
+
+### 🤝 Contributions
+
+| Project | Description | My contribution |
+|---|---|---|
+| [crizmo/KWordle](https://github.com/crizmo/KWordle) | Wordle for jailbroken Kindle devices. | Polish language support, KOReader version info in README |
+| [ultimatejimmy/xray.koplugin](https://github.com/ultimatejimmy/xray.koplugin) | X-Ray plugin for KOReader: character tracking, timeline, historical context, maps and series context. | Polish UI translation, README fix |
 
 [Cool thing :)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
