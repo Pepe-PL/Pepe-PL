@@ -139,7 +139,7 @@
 
 <div align="center">
 
-[Cool thing :)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Cool thing :)](https://watchbutdonotlearn.github.io/)
 
 
 </div>
