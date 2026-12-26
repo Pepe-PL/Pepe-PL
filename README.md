@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1500&color=2F81F7&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Patryk+Powirski+-+Pepe-PL" alt="Patryk Powirski - Pepe-PL" />
 
-<img src="https://img.shields.io/badge/📍_Warsaw,_Poland-1a1b27?style=flat-square" alt="Warsaw, Poland" />
+<p><img src="https://img.shields.io/badge/📍_Warsaw,_Poland-1a1b27?style=flat-square" alt="Warsaw, Poland" /></p>
 
 </div>
 
@@ -131,12 +131,15 @@
   <img src="https://streak-stats.demolab.com?user=Pepe-PL&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
+<div align="center">
+  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=77158&api_domain=hackatime.hackclub.com&theme=default&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime Stats" />
+</div>
+
 ---
 
 <div align="center">
 
 [Cool thing :)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,100:1a1b27&height=100&section=footer" alt="footer" width="100%" />
 
 </div>
