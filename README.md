@@ -106,7 +106,17 @@
 
 | Category | Project | What it is |
 |:--|:--|:--|
+| 🚩 Community | [**Hack Club**](https://hackclub.com) | Worldwide community of teen makers and coders |
 | 📚 Reading | [**KOReader**](https://github.com/koreader/koreader) | E-book reader for Kindle, Kobo, PocketBook and Android |
+| 🌐 Browser | [**Helium**](https://github.com/imputnet/helium) | Private, fast and open-source web browser |
+| 🛡️ Privacy | [**wBlock**](https://github.com/0xCUB3/wBlock) | Open-source Safari ad blocker for macOS and iOS |
+| 🛡️ Privacy | [**GpgFrontend**](https://github.com/saturneric/GpgFrontend) | Modern cross-platform OpenPGP tool for encryption and signing |
+| 🪟 Windows | [**WinUtil**](https://github.com/ChrisTitusTech/winutil) | Chris Titus Tech's tool for installing programs, tweaks and fixes |
+| 🪟 Windows | [**Lively Wallpaper**](https://github.com/lively-community/lively) | Open-source animated desktop wallpapers and screensavers |
+| 🐧 Linux | [**LinUtil**](https://github.com/ChrisTitusTech/linutil) | Chris Titus Tech's toolbox for everyday tasks on any distro |
+| 🎵 Music | [**foobar2000**](https://www.foobar2000.org) | Lightweight, highly customizable audio player |
+| 🎮 Games | [**RetroPie**](https://github.com/RetroPie/RetroPie-Setup) | Turns a Raspberry Pi or PC into a retro gaming console |
+| 🎮 Games | [**Prism Launcher**](https://github.com/PrismLauncher/PrismLauncher) | Open-source Minecraft launcher for managing multiple instances, mods and modpacks |
 
 ---
 
