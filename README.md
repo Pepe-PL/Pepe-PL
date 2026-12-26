@@ -2,6 +2,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1500&color=2F81F7&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Patryk+Powirski+-+Pepe-PL" alt="Patryk Powirski - Pepe-PL" />
 
+<img src="https://img.shields.io/badge/📍_Warsaw,_Poland-1a1b27?style=flat-square" alt="Warsaw, Poland" />
+
 </div>
 
 ## 🙋‍♂️ About me
@@ -56,7 +58,7 @@
 
 ---
 
-<a href="https://hackclub.com"><img width="526" height="184" alt="Hack Club flag" src="https://github.com/user-attachments/assets/419e5979-f014-4c92-bd2f-ff62582fb621" /></a>
+<a href="https://hackclub.com"><img width="100%" alt="Hack Club flag" src="https://assets.hackclub.com/flag-standalone.svg" /></a>
 
 ## 🚧 What I'm working on
 
