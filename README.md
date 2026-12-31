@@ -78,7 +78,7 @@
 | Project | Description | Tech |
 |:--|:--|:--|
 | [**Business Card PCB with NFC**](https://github.com/Pepe-PL/Business-Card-PCB-with-NFC) | A business card that shows text or opens a website when you tap it with a phone | KiCad |
-| [**PCB Christmas LED ornament**](https://github.com/Pepe-PL/PCB-Christmas-LED-ornament) | A Christmas ornament made from a PCB with an LED | KiCad |
+| [**PCB Christmas LED ornament**](https://github.com/Pepe-PL/PCB-Christmas-LED-ornament) | A Christmas ornament made from a PCB with 10 LEDs | KiCad |
 | [**Welcomepheus**](https://github.com/Pepe-PL/SlackBot-Welcomepheus) | A welcome bot for Slack with a secret word and a `/greet-me` command, hosted on Hack Club Nest | TypeScript |
 | [**Folktale**](https://github.com/Pepe-PL/Folktale) | A small text-based RPG for the Hack Club Folktale project | Python |
 
