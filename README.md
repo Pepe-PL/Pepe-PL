@@ -13,7 +13,7 @@
 - 📚 I like reading on an **e-reader**, and I make plugins and patches for **KOReader**
 - 🌍 I contribute **Polish translations** to open-source projects
 - 🖥️ I use **Windows 11**, **Fedora Linux** and **iOS**
-- 🖨️ I'll soon start working with 3D models in **Autodesk Fusion** and **Bambu Studio**
+- 🖨️ I've started making 3D models in **Autodesk Fusion** and printing them on a **BambuLab** 3D printer.
 - 🌱 Currently learning: **HTML** and **CSS**
 
 ---
@@ -65,6 +65,8 @@
 | Project | Description | My role | Status |
 |:--|:--|:--|:--:|
 | [**Process Pond**](https://github.com/Pepe-PL/ProcessPond) | An aquarium for your Windows or macOS desktop where every fish is a running program | Creator | 🟢 Active |
+| [**K742 Studio**](https://github.com/Pepe-PL/K742-Studio) | Native Windows 11 app for the Redragon ARLOKKS QMK K742 keyboard: keys, lighting and macros | Creator | 🟢 Active |
+| [**3D models**](https://github.com/Pepe-PL/First-3D-Models) | My first models made in Autodesk Fusion: a toy block, bottles and a paperclip | Creator | 🟢 Active |
 | [**WebSoundboard**](https://github.com/Pepe-PL/WebSoundboard) | A super fast, phone-friendly meme soundboard you can make your own. [▶ Live demo](https://pepe-pl.github.io/WebSoundboard/) | Creator | ✅ Done |
 | [**patryks-mod**](https://github.com/Pepe-PL/patryks-mod) | My Minecraft mod for the Hack Club Hackcraft project. [Modrinth](https://modrinth.com/mod/patryks-mod) | Creator | ✅ Done |
 | [**KWordle.koplugin**](https://github.com/Pepe-PL/KWordle.koplugin) | Wordle game for KOReader, a port of KWordle by crizmo (kurizu) | Author of the port | ✅ Done |
